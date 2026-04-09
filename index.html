@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #f1c40f;
+        }
+        .container {
+            padding: 20px;
+        }
+        .rooms {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .room-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            width: 30%;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        form {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #219150;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hotel Paradise</h1>
+    <p>Welcome to our Hotel Management System</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Rooms</a>
+    <a href="#">Booking</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Available Rooms</h2>
+    <div class="rooms">
+        <div class="room-card">
+            <h3>Single Room</h3>
+            <p>Price: ₹1500/night</p>
+            <p>1 Bed, Free Wi-Fi, AC</p>
+        </div>
+
+        <div class="room-card">
+            <h3>Double Room</h3>
+            <p>Price: ₹2500/night</p>
+            <p>2 Beds, Free Wi-Fi, AC</p>
+        </div>
+
+        <div class="room-card">
+            <h3>Deluxe Room</h3>
+            <p>Price: ₹4000/night</p>
+            <p>Luxury Stay with all amenities</p>
+        </div>
+    </div>
+
+    <h2>Book a Room</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Room Type:</label>
+        <select>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+        </select>
+
+        <label>Check-in Date:</label>
+        <input type="date" required>
+
+        <label>Check-out Date:</label>
+        <input type="date" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Hotel Paradise. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
